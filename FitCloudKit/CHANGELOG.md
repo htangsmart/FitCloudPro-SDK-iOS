@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.3.3-beta.6 build20261127001 (2026-11-27)
+
+- Improved WhatsApp compatibility with updated watch firmware, contact name updates, and QR code validation.
+
 ## V1.3.3-beta.5 build20261118001 (2026-11-18)
 
 - Fixed repeated reconnection loops after automatic login timeouts and added a notification recommending a watch reboot when login still times out after reconnection.
