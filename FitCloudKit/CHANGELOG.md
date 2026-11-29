@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## V1.3.3-beta.7 build20261129001 (2026-11-29)
+
+- Added ride-hailing enter and exit notification callbacks for compatible watches.
+- Improved Bluetooth session recovery after the Bluetooth manager resets, avoiding redundant reconnections and false disconnect notifications.
+
 ## V1.3.3-beta.6 build20261127001 (2026-11-27)
 
 - Improved WhatsApp compatibility with updated watch firmware, contact name updates, and QR code validation.

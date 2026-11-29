@@ -920,6 +920,12 @@ typedef void (^FitCloudOtherModulesFirmwareVersionQueryCompletion)(BOOL succeed,
 /// Device requests the app to exit voice ride hailing.
 - (void)onDeviceRequestExitVoiceRideHailing;
 
+/// Notifies that the device entered the ride-hailing mode.
+- (void)onDeviceDidEnterVoiceRideHailing;
+
+/// Notifies that the device exited the ride-hailing mode.
+- (void)onDeviceDidExitVoiceRideHailing;
+
 /// Device requests the app to establish a translation coordination session.
 /// - Parameters:
 ///   - mode: The requested translation mode.

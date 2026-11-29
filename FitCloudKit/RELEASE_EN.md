@@ -1,6 +1,6 @@
 # RELEASES
 
-## pcjbird 2026-11-27 Version:1.3.3-beta.6 Build:20261127001
+## pcjbird 2026-11-29 Version:1.3.3-beta.7 Build:20261129001
 
 - Improved WhatsApp connection recovery, chat identity consistency, message ordering, and duplicate reply handling.
 - Improved WhatsApp image and voice compatibility, added App-language support and optional audio processing, and enhanced background speech-to-text replies.
@@ -8,6 +8,8 @@
 - Added device capability reporting for the number of wear days required to establish an HRV baseline, defaulting to 14 days when unspecified.
 - Added network connectivity support for Alipay on compatible watches.
 - Improved automatic login timeout recovery: reconnect after three consecutive timeouts; if login times out again after reconnection, keep the connection, stop retrying, and notify the app via FITCLOUDEVENT_PERIPHERAL_REBOOT_RECOMMENDED_NOTIFY to recommend restarting the watch.
+- Added ride-hailing enter and exit notification callbacks for compatible watches.
+- Improved Bluetooth session recovery after the Bluetooth manager resets, avoiding redundant reconnections and false disconnect notifications.
 
 ## pcjbird 2026-10-28 Version:1.3.2 Build:20261028002
 
