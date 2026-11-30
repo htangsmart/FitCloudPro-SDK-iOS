@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.3.3-beta.8 build20261130001 (2026-11-30)
+
+- Fixed an issue where offline map downloads could fail on compatible watches.
+
 ## V1.3.3-beta.7 build20261129001 (2026-11-29)
 
 - Added ride-hailing enter and exit notification callbacks for compatible watches.
