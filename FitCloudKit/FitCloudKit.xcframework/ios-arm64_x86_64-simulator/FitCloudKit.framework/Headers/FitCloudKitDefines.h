@@ -2854,13 +2854,11 @@ typedef NS_OPTIONS(Byte, FitCloudUgreenAlwaysOnPage) {
     FitCloudUgreenAlwaysOnPageStatus = 1 << 1,
 };
 
-/// Lyrics theme mode.
-typedef NS_ENUM(Byte, FitCloudUgreenLyricsTheme) {
-    FitCloudUgreenLyricsThemeCustom = 0,
-    FitCloudUgreenLyricsThemeDeepSea = 1,
-    FitCloudUgreenLyricsThemeAurora = 2,
-    FitCloudUgreenLyricsThemeStarrySky = 3,
-    FitCloudUgreenLyricsThemeVitality = 4,
+/// Player theme mode.
+typedef NS_ENUM(Byte, FitCloudUgreenPlayerTheme) {
+    FitCloudUgreenPlayerThemeCustom = 0,
+    FitCloudUgreenPlayerThemeDeepSea = 1,
+    FitCloudUgreenPlayerThemeAurora = 2,
 };
 
 #endif /* FitCloudKitDefines_h */

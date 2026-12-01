@@ -130,7 +130,7 @@
 		</data>
 		<key>Headers/FitCloudDanmakuModel.h</key>
 		<data>
-		OwepCNurqmqKyCUs1vVizh8ePZA=
+		DLFw3D5IH0yu4CzF7w9yhcvDxY0=
 		</data>
 		<key>Headers/FitCloudDataModels.h</key>
 		<data>
@@ -318,11 +318,11 @@
 		</data>
 		<key>Headers/FitCloudKit+UGreen.h</key>
 		<data>
-		41eRXd+razB5WNopDEB6HX7awPE=
+		kOWibY3o//yB5Z2C/VnRsBC8NCs=
 		</data>
 		<key>Headers/FitCloudKit.h</key>
 		<data>
-		UH0z1wXbtnJc+O7Styjh8dLmRhc=
+		MLntH0i7iQUtcYpAKgQiWnL2TBs=
 		</data>
 		<key>Headers/FitCloudKitConnectRecord.h</key>
 		<data>
@@ -330,7 +330,7 @@
 		</data>
 		<key>Headers/FitCloudKitDefines.h</key>
 		<data>
-		Y+oL2XZ3yYaBkerMV52aw0WBjUA=
+		nZslCLtWBN6+z4xrgxka6dFXWnU=
 		</data>
 		<key>Headers/FitCloudLSRObject.h</key>
 		<data>
@@ -442,7 +442,7 @@
 		</data>
 		<key>Headers/FitCloudUgreenConfig.h</key>
 		<data>
-		ckjZslm+w+4yXaaJ03LqI7tCClg=
+		8oM4s3+K/WCXicq+fsnwz/Ul3vA=
 		</data>
 		<key>Headers/FitCloudUserProfileObject.h</key>
 		<data>
@@ -542,7 +542,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		al/PZpGjqfIVLwAXXabX22VOdSo=
+		hitHGruIEbAzAcLJAOpl/wJTsIg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -772,7 +772,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iGub7oqf/AJhxowntzAROWIqHL4chrfRXNM7MJAnwDw=
+			SeK2b/Sz1+nP8PdZHAt4C7jOnT4WbVJD3kzcvmfi/qg=
 			</data>
 		</dict>
 		<key>Headers/FitCloudDataModels.h</key>
@@ -1101,14 +1101,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			u8u1y+b1E5zH72sJvoT5Us+7Tomiyxn2SSWFqOSdveY=
+			pr6tBwe1Ul0PJSNfjuWT2ssGxGYv5RbaotnGv4vha5E=
 			</data>
 		</dict>
 		<key>Headers/FitCloudKit.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WbJuf/c3OFjfgec2GeO9a3Y5j33hV17NFLYsRjpQPyw=
+			Q5hkzzrBKGgKj74Fv8knOdtp16lq8yIZfEBfobQF4Q4=
 			</data>
 		</dict>
 		<key>Headers/FitCloudKitConnectRecord.h</key>
@@ -1122,7 +1122,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			e196Kn6oueHE48Q6whG2l7p7+kri8c8sbOKX0u8HmEo=
+			V1nB4lmDwuMMO/W9SwalaslLMn1Fdx0F1KQ8Ok1WWDw=
 			</data>
 		</dict>
 		<key>Headers/FitCloudLSRObject.h</key>
@@ -1318,7 +1318,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lA2r6Uhrm1/QQm2kjFC0RjEkP/oc4OkoAz2kn6kleac=
+			OVqKKtffKImxPHElcDQYMVgItChWt0VspB/D2YngdQk=
 			</data>
 		</dict>
 		<key>Headers/FitCloudUserProfileObject.h</key>

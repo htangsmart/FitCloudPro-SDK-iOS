@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## V1.3.3-beta.9 build20261201001 (2026-12-01)
+
+- Added support for sending the UGREEN player background to compatible watches.
+- Updated UGREEN player theme settings and danmaku colors on compatible watches.
+
 ## V1.3.3-beta.8 build20261130001 (2026-11-30)
 
 - Fixed an issue where offline map downloads could fail on compatible watches.

@@ -21,11 +21,9 @@ NS_ASSUME_NONNULL_BEGIN
 /// Pages whose screens remain always on.
 @property(nonatomic, assign) FitCloudUgreenAlwaysOnPage alwaysOnPages;
 
-/// Lyrics theme.
-@property(nonatomic, assign) FitCloudUgreenLyricsTheme lyricsTheme;
+/// Player theme.
+@property(nonatomic, assign) FitCloudUgreenPlayerTheme playerTheme;
 
-/// Lyrics RGBA color. Used when `lyricsTheme` is `FitCloudUgreenLyricsThemeCustom`.
-@property(nonatomic, strong) UIColor *lyricsColor;
 
 /// Returns whether every field can be encoded by the Bluetooth protocol.
 - (BOOL)isValid;
