@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.3.3-beta.10 build20261201002 (2026-12-01)
+
+- Fixed a rare crash that could occur when the scan timeout timer fired while scanning was being stopped or restarted.
+
 ## V1.3.3-beta.9 build20261201001 (2026-12-01)
 
 - Added support for sending the UGREEN player background to compatible watches.
