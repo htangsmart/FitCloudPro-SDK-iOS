@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.3.3-beta.12 build20261203002 (2026-12-03)
+
+- Fixed a firmware compatibility issue that could cause UGREEN settings requests to fail or time out.
+
 ## V1.3.3-beta.11 build20261203001 (2026-12-03)
 
 - Updated UGREEN player backgrounds to respect the 14 KB file size limit and the watch rotation setting.

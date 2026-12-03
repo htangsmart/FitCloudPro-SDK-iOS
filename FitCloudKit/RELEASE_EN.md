@@ -1,6 +1,6 @@
 # RELEASES
 
-## pcjbird 2026-12-03 Version:1.3.3-beta.11 Build:20261203001
+## pcjbird 2026-12-03 Version:1.3.3-beta.12 Build:20261203002
 
 - Improved WhatsApp connection recovery, chat identity consistency, message ordering, and duplicate reply handling.
 - Improved WhatsApp image and voice compatibility, added App-language support and optional audio processing, and enhanced background speech-to-text replies.
