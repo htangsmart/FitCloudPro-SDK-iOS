@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.3.3-beta.11 build20261203001 (2026-12-03)
+
+- Updated UGREEN player backgrounds to respect the 14 KB file size limit and the watch rotation setting.
+
 ## V1.3.3-beta.10 build20261201002 (2026-12-01)
 
 - Fixed a rare crash that could occur when the scan timeout timer fired while scanning was being stopped or restarted.
