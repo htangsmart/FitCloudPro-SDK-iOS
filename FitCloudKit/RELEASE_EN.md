@@ -1,6 +1,6 @@
 # RELEASES
 
-## pcjbird 2026-12-03 Version:1.3.3-beta.12 Build:20261203002
+## pcjbird 2026-12-07 Version:1.3.3-beta.13 Build:20261207001
 
 - Improved WhatsApp connection recovery, chat identity consistency, message ordering, and duplicate reply handling.
 - Improved WhatsApp image and voice compatibility, added App-language support and optional audio processing, and enhanced background speech-to-text replies.
@@ -14,6 +14,7 @@
 - Added support for sending the UGREEN player background on compatible watches (sendUgreenPlayerBackground:progress:completion:).
 - Updated UGREEN player theme settings and danmaku colors on compatible watches; danmaku colors now use the watch built-in color list.
 - Fixed a rare crash that could occur when the scan timeout timer fired while scanning was being stopped or restarted.
+- Filtered out suspected AIMA electric vehicle devices from device discovery results.
 
 ## pcjbird 2026-10-28 Version:1.3.2 Build:20261028002
 

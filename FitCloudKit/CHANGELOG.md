@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.3.3-beta.13 build20261207001 (2026-12-07)
+
+- Filtered out suspected AIMA electric vehicle devices from device discovery results.
+
 ## V1.3.3-beta.12 build20261203002 (2026-12-03)
 
 - Fixed a firmware compatibility issue that could cause UGREEN settings requests to fail or time out.
