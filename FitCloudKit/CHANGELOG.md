@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## V1.3.3-beta.14 build20261208001 (2026-12-08)
+
+- Added Telegram login and messaging support, with WhatsApp and Telegram available individually or together on compatible watches.
+- Added capability-based chat voice delivery and playback, and improved watch recording submission and media compatibility.
+- Added device capability reporting for chat voice storage, Telegram, Max, and preset health monitoring durations.
+
 ## V1.3.3-beta.13 build20261207001 (2026-12-07)
 
 - Filtered out suspected AIMA electric vehicle devices from device discovery results.

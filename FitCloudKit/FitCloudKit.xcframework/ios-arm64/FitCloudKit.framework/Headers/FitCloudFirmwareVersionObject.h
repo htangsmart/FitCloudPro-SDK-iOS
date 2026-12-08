@@ -464,4 +464,16 @@
 /// Whether the device supports factory test OTA mode.
 @property(nonatomic, readonly) BOOL supportsFactoryTestOTAMode;
 
+/// Whether chat apps (e.g. WhatsApp) support storing voice files.
+@property(nonatomic, readonly) BOOL supportsChatAppVoiceFileStorage;
+
+/// Whether the device supports Telegram features.
+@property(nonatomic, readonly) BOOL supportsTelegram;
+
+/// Whether the device supports the Max app.
+@property(nonatomic, readonly) BOOL supportsMaxApp;
+
+/// Whether health monitoring durations are restricted to 5, 10, 15, 20, 30, or 60.
+@property(nonatomic, readonly) BOOL requiresPresetHealthMonitoringDurations;
+
 @end

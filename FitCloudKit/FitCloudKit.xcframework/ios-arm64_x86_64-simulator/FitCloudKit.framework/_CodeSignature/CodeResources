@@ -194,7 +194,7 @@
 		</data>
 		<key>Headers/FitCloudFirmwareVersionObject.h</key>
 		<data>
-		dFHfInjvTUgR9tbjdQJaxFzqGfQ=
+		ZqDYoVHfDQyfeIyWCz+awknmnZ8=
 		</data>
 		<key>Headers/FitCloudGPSFileExpireTimeModel.h</key>
 		<data>
@@ -322,7 +322,7 @@
 		</data>
 		<key>Headers/FitCloudKit.h</key>
 		<data>
-		RaMR7loxMwilr24zsnlQNxEiD+o=
+		DQOyXfe1vNbiuwF167pUMTuk93c=
 		</data>
 		<key>Headers/FitCloudKitConnectRecord.h</key>
 		<data>
@@ -542,7 +542,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Ct1gPNx1LXWGFiV6qIMWDxoG4qw=
+		2C7+5nHTafj6UVQO1sI3gLvaOek=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -884,7 +884,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xHrIh6uMTyzYjdwYqzNC6P2HUHOQiwUg789wQ1D75EM=
+			zTFtO7NmvvkZYzvjPh/x4Zr8YbAbjUWI441s0kTj76E=
 			</data>
 		</dict>
 		<key>Headers/FitCloudGPSFileExpireTimeModel.h</key>
@@ -1108,7 +1108,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			v8J86Qf4FgrFSJuR0YOd/v+OjWlb7EAasIq7zAApWQM=
+			A7o4mQm1wugB7gxM4lSXiQ1XjPhL5knWkMgtrmbNIG8=
 			</data>
 		</dict>
 		<key>Headers/FitCloudKitConnectRecord.h</key>

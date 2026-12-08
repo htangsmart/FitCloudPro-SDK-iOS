@@ -1,4 +1,5 @@
 #import <Foundation/Foundation.h>
+#import "FitCloudChat.h"
 NS_ASSUME_NONNULL_BEGIN
 /// PCM is 16 kHz mono signed Int16 little-endian. Completion may use any queue.
 /// Return equal-length processed PCM, or nil to use the original recording.
