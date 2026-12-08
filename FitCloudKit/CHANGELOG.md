@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.3.3-beta.15 build20261208002 (2026-12-08)
+
+- Improved device discovery filtering to reject unsupported device identifiers and incomplete advertisement data.
+
 ## V1.3.3-beta.14 build20261208001 (2026-12-08)
 
 - Added Telegram login and messaging support, with WhatsApp and Telegram available individually or together on compatible watches.
