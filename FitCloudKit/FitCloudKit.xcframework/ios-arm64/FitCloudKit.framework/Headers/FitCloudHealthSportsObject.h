@@ -11,6 +11,7 @@
 #import <FitCloudKit/FitCloudKitDefines.h>
 #import <FitCloudKit/FitCloudSecureCoding.h>
 #import <FitCloudKit/FitCloudWorkoutSummaryDataModel.h>
+#import <FitCloudKit/FitCloudECGMeasurementV2EventObject.h>
 
 NS_ASSUME_NONNULL_BEGIN
 
@@ -167,6 +168,20 @@ NS_ASSUME_NONNULL_BEGIN
 /// 手表心电数据记录
 @interface FitCloudECGRecordObject : FitCloudManualSyncRecordObject <FitCloudECGItemObject *>
 
+@end
+
+/// A signed V2 ECG sample, in microvolts, from historical synchronization.
+@interface FitCloudECGMeasurementV2ItemObject : FitCloudManualSyncItemObject
+@property(nonatomic, assign) SInt32 value;
+@property(nonatomic, assign) UInt32 sampleIndex;
+@end
+
+/// A completed historical V2 ECG measurement (sync type 0x87).
+/// Returned through the existing health/sports history callback alongside other records.
+@interface FitCloudECGMeasurementV2RecordObject : FitCloudManualSyncRecordObject<FitCloudECGMeasurementV2ItemObject *>
+@property(nonatomic, strong) FitCloudECGMeasurementV2SummaryObject *summary;
+/// Status events retain their original sample indexes; waveform samples are in items.
+@property(nonatomic, copy) NSArray<FitCloudECGMeasurementV2EventObject *> *statusEvents;
 @end
 
 #pragma mark - 呼吸频率

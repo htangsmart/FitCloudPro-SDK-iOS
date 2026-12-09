@@ -1,6 +1,6 @@
 # RELEASES
 
-## pcjbird 2026-12-09 Version:1.3.3-beta.16 Build:20261209001
+## pcjbird 2026-12-09 Version:1.3.3-beta.17 Build:20261209002
 
 - Improved WhatsApp connection recovery, chat identity consistency, message ordering, and duplicate reply handling.
 - Improved WhatsApp image and voice compatibility, added App-language support and optional audio processing, and enhanced background speech-to-text replies.
@@ -19,6 +19,7 @@
 - Added support for chat voice delivery, storage, and on-demand playback based on device capabilities.
 - Added device capability reporting for chat voice storage, Telegram, Max, and preset-only health monitoring durations.
 - Fixed watch face transfers getting stuck on compatible watches and ensured repeated transfer failures end with an error.
+- Added V2 ECG metrics and history synchronization on compatible watches, including SDNN, HRV, QRS direction, ST amplitude, measurement start time, and sampling rate, while preserving legacy ECG compatibility.
 
 ## pcjbird 2026-10-28 Version:1.3.2 Build:20261028002
 

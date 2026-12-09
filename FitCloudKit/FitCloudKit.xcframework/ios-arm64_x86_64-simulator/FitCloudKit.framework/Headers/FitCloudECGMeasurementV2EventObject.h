@@ -33,6 +33,10 @@ NS_ASSUME_NONNULL_BEGIN
 @property(nonatomic, strong, nullable) NSNumber *qtc;
 /// Metrics: The current RMSSD value, in milliseconds. Nil means unchanged; 0 means unavailable.
 @property(nonatomic, strong, nullable) NSNumber *rmssd;
+/// Metrics: SDNN in milliseconds. Nil means unchanged; 0 means unavailable.
+@property(nonatomic, strong, nullable) NSNumber *sdnn;
+/// Metrics: Most recent qualified RR interval in milliseconds. Nil means unchanged; 0 means unavailable.
+@property(nonatomic, strong, nullable) NSNumber *hrv;
 /// Progress: A value from 0 through 100.
 @property(nonatomic, assign) UInt8 progress;
 /// Completed: The final measurement summary.

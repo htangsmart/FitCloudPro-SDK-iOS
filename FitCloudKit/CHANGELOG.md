@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.3.3-beta.17 build20261209002 (2026-12-09)
+
+- Added SDNN, HRV, QRS direction, ST amplitude, measurement start time, and sampling rate to V2 ECG results, with support for V2 ECG history synchronization and continued legacy ECG compatibility.
+
 ## V1.3.3-beta.16 build20261209001 (2026-12-09)
 
 - Fixed watch face transfers getting stuck on compatible watches and ensured repeated transfer failures end with an error.

@@ -138,11 +138,11 @@
 		</data>
 		<key>Headers/FitCloudECGMeasurementV2EventObject.h</key>
 		<data>
-		q2hNcIP0QWTfqlvKURYpY47wSdE=
+		N0ipUZZeE7z9QGxbqo8KME+fIFg=
 		</data>
 		<key>Headers/FitCloudECGMeasurementV2SummaryObject.h</key>
 		<data>
-		NNG2Hbu9bQ+I5oaH3eLdBaV2rdI=
+		c2cSyAQUqbXS/PInJMUBJrc5yE0=
 		</data>
 		<key>Headers/FitCloudECard.h</key>
 		<data>
@@ -254,7 +254,7 @@
 		</data>
 		<key>Headers/FitCloudHealthSportsObject.h</key>
 		<data>
-		9+yIV9LYKNlsuesEiyrvoPRoWDk=
+		zc6rmpulSnlws3lYee4RzDoUBHU=
 		</data>
 		<key>Headers/FitCloudHeartRateAlertEvent.h</key>
 		<data>
@@ -322,7 +322,7 @@
 		</data>
 		<key>Headers/FitCloudKit.h</key>
 		<data>
-		Rtiep/aMxJw2KdgSwH8qp/hacKc=
+		CUeDOvazKE5I+innK4ovqchl3Ks=
 		</data>
 		<key>Headers/FitCloudKitConnectRecord.h</key>
 		<data>
@@ -542,7 +542,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		CbSq1PV0whtVRFqbgiEk0CBwb24=
+		/UT0L5B8APz4nZ9731CNcRz6qAA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -786,14 +786,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eUTvjI43jlA5AsCE865RQBo+0F4rDV0BddmTeZK1qmw=
+			INh2HEq+Qj8ftjZa0tiYab7WO+ugDmrE0iMOq9aX534=
 			</data>
 		</dict>
 		<key>Headers/FitCloudECGMeasurementV2SummaryObject.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0T5w9uTY4IywflyBT1eRSExwAtAIKOe7kOAY/sMdQZY=
+			8Jra3RPHSTsMWlcJaYqXlj0AFqNPU9ZouER2juud+ZE=
 			</data>
 		</dict>
 		<key>Headers/FitCloudECard.h</key>
@@ -989,7 +989,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gclGjwSOG7UDilDm8wYb86RmUB9dF6YsOiACmNGanaI=
+			CSp0E0sgjxWS0ge4Ydw4kbtBFlKHpamEUXRBh2yVPP4=
 			</data>
 		</dict>
 		<key>Headers/FitCloudHeartRateAlertEvent.h</key>
@@ -1108,7 +1108,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UohsQzlK6ZKxU/p5F5WMXGn81gauk3SQvKaeUvJy4n8=
+			xJv6NlR3LKAGzAIAjNvoq8hFnF1JgG0QBUm2I8hXGok=
 			</data>
 		</dict>
 		<key>Headers/FitCloudKitConnectRecord.h</key>

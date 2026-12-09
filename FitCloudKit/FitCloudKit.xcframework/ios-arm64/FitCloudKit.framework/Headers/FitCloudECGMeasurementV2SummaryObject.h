@@ -33,6 +33,19 @@ NS_ASSUME_NONNULL_BEGIN
 /// The QRS duration, in milliseconds, or nil when unavailable.
 @property(nonatomic, strong, nullable) NSNumber *qrsDuration;
 
+/// SDNN in milliseconds, or nil when unavailable.
+@property(nonatomic, strong, nullable) NSNumber *sdnn;
+/// QRS main-wave direction: 0 unknown, 1 upward, 2 downward. Nil when absent.
+@property(nonatomic, strong, nullable) NSNumber *qrsDirection;
+/// Signed ST amplitude in millivolts. Zero is valid; nil means unavailable.
+@property(nonatomic, strong, nullable) NSNumber *stAmplitude;
+/// Most recent qualified RR interval in milliseconds, or nil when unavailable.
+@property(nonatomic, strong, nullable) NSNumber *hrv;
+/// Measurement start time decoded using the protocol's packed local calendar format.
+@property(nonatomic, strong) NSDate *startTime;
+/// Actual sampling rate in hertz.
+@property(nonatomic, assign) UInt16 samplingRate;
+
 @end
 
 NS_ASSUME_NONNULL_END
