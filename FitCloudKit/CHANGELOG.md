@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.3.3-beta.16 build20261209001 (2026-12-09)
+
+- Fixed watch face transfers getting stuck on compatible watches and ensured repeated transfer failures end with an error.
+
 ## V1.3.3-beta.15 build20261208002 (2026-12-08)
 
 - Improved device discovery filtering to reject unsupported device identifiers and incomplete advertisement data.
