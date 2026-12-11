@@ -25,6 +25,10 @@ NS_ASSUME_NONNULL_BEGIN
 @property(nonatomic, assign) UInt32 sampleIndex;
 /// Waveform: Signed ECG samples, in microvolts.
 @property(nonatomic, copy, nullable) NSArray<NSNumber *> *samples;
+/// Waveform: YES when the samples in this packet are measured (reliable) data; NO when
+/// the device is still warming up and the samples are placeholders. Firmware that predates
+/// the reliability flag always reports YES.
+@property(nonatomic, assign) BOOL reliable;
 /// LeadContact: YES when contact is detected; otherwise NO.
 @property(nonatomic, assign) BOOL leadContacted;
 /// Metrics: The current heart rate, in beats per minute. Nil means unchanged; 0 means unavailable.

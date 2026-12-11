@@ -22,7 +22,7 @@
 		</data>
 		<key>Headers/FitCloudAllConfigObject.h</key>
 		<data>
-		IZOSdAWB5TLqQk/Ki6FPUJR9m38=
+		udQkTzQRlOJ0TexyjwBnmh1Kpvg=
 		</data>
 		<key>Headers/FitCloudAppSidePermissionStatusModel.h</key>
 		<data>
@@ -138,7 +138,7 @@
 		</data>
 		<key>Headers/FitCloudECGMeasurementV2EventObject.h</key>
 		<data>
-		N0ipUZZeE7z9QGxbqo8KME+fIFg=
+		mr7o7UL9OdIlEY35lGebmuqnI3w=
 		</data>
 		<key>Headers/FitCloudECGMeasurementV2SummaryObject.h</key>
 		<data>
@@ -322,7 +322,7 @@
 		</data>
 		<key>Headers/FitCloudKit.h</key>
 		<data>
-		CUeDOvazKE5I+innK4ovqchl3Ks=
+		t6WBS1XouoKoMC0Dl/yaWRh92w8=
 		</data>
 		<key>Headers/FitCloudKitConnectRecord.h</key>
 		<data>
@@ -330,7 +330,7 @@
 		</data>
 		<key>Headers/FitCloudKitDefines.h</key>
 		<data>
-		nZslCLtWBN6+z4xrgxka6dFXWnU=
+		FBjBCwCxQLHzyLW3yxkox5o5I1U=
 		</data>
 		<key>Headers/FitCloudLSRObject.h</key>
 		<data>
@@ -542,7 +542,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		/UT0L5B8APz4nZ9731CNcRz6qAA=
+		+b9Ycei6jg5XWt4DZiMS2SRt1No=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -583,7 +583,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			WdXhon5IWPp67CC+mOLCZ9iJXaxDx7xbcjQMSMAd00c=
+			ltFc9g+7RW8QIxJ/lhbq32OCFR3JzIWugPVTH+H7XeM=
 			</data>
 		</dict>
 		<key>Headers/FitCloudAppSidePermissionStatusModel.h</key>
@@ -786,7 +786,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			INh2HEq+Qj8ftjZa0tiYab7WO+ugDmrE0iMOq9aX534=
+			+infUt8yJtXeA5XPvfI2ale9XGG05roSGOMFXbVaD9U=
 			</data>
 		</dict>
 		<key>Headers/FitCloudECGMeasurementV2SummaryObject.h</key>
@@ -1108,7 +1108,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xJv6NlR3LKAGzAIAjNvoq8hFnF1JgG0QBUm2I8hXGok=
+			ZOVZJW8bvlbt8PIDamptDYeg/dzVUh37iAEEQ0oFneA=
 			</data>
 		</dict>
 		<key>Headers/FitCloudKitConnectRecord.h</key>
@@ -1122,7 +1122,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			V1nB4lmDwuMMO/W9SwalaslLMn1Fdx0F1KQ8Ok1WWDw=
+			wPw/4wTc5Wgr+h1MqO7GcAZ/pogz3+RMpi8AqwKMBfA=
 			</data>
 		</dict>
 		<key>Headers/FitCloudLSRObject.h</key>

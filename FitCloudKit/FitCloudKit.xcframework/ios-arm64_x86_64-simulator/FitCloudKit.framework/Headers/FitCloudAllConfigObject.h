@@ -98,6 +98,9 @@ NS_ASSUME_NONNULL_BEGIN
 /// 建立 HRV 基准区间所需的佩戴天数，默认为 14 天。
 @property(nonatomic, readonly) NSInteger hrvBaselineDays;
 
+/// 运动互联设备支持的最大运动时间，单位分钟。设备未上报或上报为 0 时默认为 360 分钟。
+@property(nonatomic, readonly) NSInteger maxCompanionWorkoutDurationInMinutes;
+
 /// 每分钟运动动态心率的数量
 @property(nonatomic, strong, nullable) NSNumber *exerciseBPMDataPerMinute;
 

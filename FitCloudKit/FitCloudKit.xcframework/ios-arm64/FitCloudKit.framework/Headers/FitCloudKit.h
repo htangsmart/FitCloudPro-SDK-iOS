@@ -10,7 +10,7 @@
 //          FitCloudPro 智能手表 iOS 框架，封装了与手表设备通信等核心功能。
 //
 //  构建版本：
-//      pcjbird    2026-12-09  Version:1.3.3-beta.17 Build:20261209002
+//      pcjbird    2026-12-11  Version:1.3.3-beta.18 Build:20261211001
 
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>

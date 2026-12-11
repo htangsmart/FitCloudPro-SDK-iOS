@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.3.3-beta.18 build20261211001 (2026-12-11)
+
+- Added a reliability flag to V2 ECG waveform samples so apps can distinguish warm-up placeholder data from measured data, and added device capability reporting for the maximum companion workout duration, defaulting to 360 minutes when unspecified.
+
 ## V1.3.3-beta.17 build20261209002 (2026-12-09)
 
 - Added SDNN, HRV, QRS direction, ST amplitude, measurement start time, and sampling rate to V2 ECG results, with support for V2 ECG history synchronization and continued legacy ECG compatibility.
