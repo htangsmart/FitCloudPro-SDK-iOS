@@ -241,6 +241,10 @@ extern NSString *const FITCLOUDEVENT_WATCHFACE_TOGGLED_NOTIFY;
 /// Notification when the watch enters sleep mode
 extern NSString *const FITCLOUDEVENT_WATCHSIDE_ENTERED_SLEEP_MODE_NOTIFY;
 
+/// Notification when the watch enters the danmaku (barrage) page (UGREEN custom).
+/// The application may query the danmaku list via `queryDanmakuArrayWithCompletion:` upon receiving this.
+extern NSString *const FITCLOUDEVENT_WATCHSIDE_ENTERED_DANMAKU_PAGE_NOTIFY;
+
 /// Notification of heart rate measurement result
 ///
 /// - Parameter userInfo: Dictionary containing timestamp and heart rate value

@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## V1.3.3-beta.19 build20261214001 (2026-12-14)
+
+- Added UGREEN danmaku management on compatible watches, including querying the full danmaku list, deleting a single danmaku by index, and a watch-side notification when the user enters the danmaku page.
+- Danmaku color now uses the built-in color index from the UGREEN configuration instead of per-item color data.
+
 ## V1.3.3-beta.18 build20261211001 (2026-12-11)
 
 - Added a reliability flag to V2 ECG waveform samples so apps can distinguish warm-up placeholder data from measured data, and added device capability reporting for the maximum companion workout duration, defaulting to 360 minutes when unspecified.

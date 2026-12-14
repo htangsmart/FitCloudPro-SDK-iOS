@@ -1,6 +1,6 @@
 # RELEASES
 
-## pcjbird 2026-12-11 Version:1.3.3-beta.18 Build:20261211001
+## pcjbird 2026-12-14 Version:1.3.3-beta.19 Build:20261214001
 
 - Improved WhatsApp connection recovery, chat identity consistency, message ordering, and duplicate reply handling.
 - Improved WhatsApp image and voice compatibility, added App-language support and optional audio processing, and enhanced background speech-to-text replies.
@@ -22,6 +22,8 @@
 - Added V2 ECG metrics and history synchronization on compatible watches, including SDNN, HRV, QRS direction, ST amplitude, measurement start time, and sampling rate, while preserving legacy ECG compatibility.
 - Added a reliability flag to V2 ECG waveform samples, allowing apps to distinguish warm-up placeholder data from measured data.
 - Added device capability reporting for the maximum companion workout duration, defaulting to 360 minutes when unspecified.
+- Added UGREEN danmaku management on compatible watches: query the full danmaku list (queryDanmakuArrayWithCompletion:), delete a single danmaku by index (deleteDanmakuAtIndex:completion:), plus a new FITCLOUDEVENT_WATCHSIDE_ENTERED_DANMAKU_PAGE_NOTIFY event when the user enters the danmaku page on the watch.
+- Danmaku color now uses the built-in color index from the UGREEN configuration rather than per-item color data.
 
 ## pcjbird 2026-10-28 Version:1.3.2 Build:20261028002
 

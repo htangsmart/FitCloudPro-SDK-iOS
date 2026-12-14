@@ -1,6 +1,6 @@
 # 版本更新日志
 
-## pcjbird 2026-12-11 Version:1.3.3-beta.18 Build:20261211001
+## pcjbird 2026-12-14 Version:1.3.3-beta.19 Build:20261214001
 
 - 优化 WhatsApp 连接恢复、会话识别、消息顺序及重复回复处理。
 - 改善 WhatsApp 图片与语音兼容性，新增跟随 App 语言和可选音频处理支持，并优化后台语音转文本回复。
@@ -22,6 +22,8 @@
 - 新增兼容手表的 V2 心电指标与历史数据同步支持，补充 SDNN、HRV、QRS 主波方向、ST 振幅、测量开始时间和采样率，并保持旧心电协议兼容。
 - 新增 V2 心电波形采样的可靠标识，App 可据此区分设备预热期占位数据与实测数据。
 - 新增运动互联设备支持的最大运动时间设备能力，未上报或为 0 时默认为 360 分钟。
+- 新增绿联弹幕管理支持：查询完整弹幕列表（queryDanmakuArrayWithCompletion:）、按索引删除单条弹幕（deleteDanmakuAtIndex:completion:），并新增手表端进入弹幕页面通知事件 FITCLOUDEVENT_WATCHSIDE_ENTERED_DANMAKU_PAGE_NOTIFY。
+- 弹幕颜色改用绿联配置中的内置颜色索引，不再随每条弹幕单独下发颜色数据。
 
 ## pcjbird 2026-10-28 Version:1.3.2 Build:20261028002
 

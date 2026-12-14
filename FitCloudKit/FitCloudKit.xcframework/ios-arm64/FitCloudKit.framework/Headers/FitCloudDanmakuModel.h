@@ -21,9 +21,6 @@ NS_ASSUME_NONNULL_BEGIN
 /// The text content of the danmaku. UTF-8 encoded, max 128 bytes (excluding null terminator).
 @property(nonatomic, copy) NSString *text;
 
-/// The index of the color in the firmware built-in color list. The App should pick one index from the list.
-@property(nonatomic, assign) UInt8 colorIndex;
-
 /// The font size in pixels (e.g., 32 means 32px).
 @property(nonatomic, assign) UInt8 fontSize;
 

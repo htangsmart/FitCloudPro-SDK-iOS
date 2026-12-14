@@ -24,6 +24,8 @@ NS_ASSUME_NONNULL_BEGIN
 /// Player theme.
 @property(nonatomic, assign) FitCloudUgreenPlayerTheme playerTheme;
 
+/// Global danmaku color index into the firmware built-in color list. All danmaku use this index.
+@property(nonatomic, assign) UInt8 danmakuColorIndex;
 
 /// Returns whether every field can be encoded by the Bluetooth protocol.
 - (BOOL)isValid;

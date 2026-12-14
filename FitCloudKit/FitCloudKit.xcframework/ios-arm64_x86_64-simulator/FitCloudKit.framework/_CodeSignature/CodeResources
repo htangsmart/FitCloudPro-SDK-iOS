@@ -130,7 +130,7 @@
 		</data>
 		<key>Headers/FitCloudDanmakuModel.h</key>
 		<data>
-		DLFw3D5IH0yu4CzF7w9yhcvDxY0=
+		/S2LrR8cEkSPzGHilPiGA8pF9XE=
 		</data>
 		<key>Headers/FitCloudDataModels.h</key>
 		<data>
@@ -174,7 +174,7 @@
 		</data>
 		<key>Headers/FitCloudEvent.h</key>
 		<data>
-		Cu9sls2Q+hdSICQzBzteC9oV9Xc=
+		8Faa3VpK8glbWvu+rl4VdKn78dI=
 		</data>
 		<key>Headers/FitCloudFestivalWishTimeModel.h</key>
 		<data>
@@ -322,7 +322,7 @@
 		</data>
 		<key>Headers/FitCloudKit.h</key>
 		<data>
-		t6WBS1XouoKoMC0Dl/yaWRh92w8=
+		hxnBdvTspe1KIY2HSbTJ6fHkSdc=
 		</data>
 		<key>Headers/FitCloudKitConnectRecord.h</key>
 		<data>
@@ -442,7 +442,7 @@
 		</data>
 		<key>Headers/FitCloudUgreenConfig.h</key>
 		<data>
-		8oM4s3+K/WCXicq+fsnwz/Ul3vA=
+		Gwt/gGD3g8wqnJvpP3/sik2nEXg=
 		</data>
 		<key>Headers/FitCloudUserProfileObject.h</key>
 		<data>
@@ -542,7 +542,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		+b9Ycei6jg5XWt4DZiMS2SRt1No=
+		Id+gR4NknHpxKYoAHehLwt17ipE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -772,7 +772,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SeK2b/Sz1+nP8PdZHAt4C7jOnT4WbVJD3kzcvmfi/qg=
+			lPGIkyOWZfkd8UJCrjTzMWL8GwGzEdNjC2BY90AdX50=
 			</data>
 		</dict>
 		<key>Headers/FitCloudDataModels.h</key>
@@ -849,7 +849,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aYhA8bN2euopYiRn17ivrbO9J1dDaJjgr42f+k+/SR0=
+			xwiUrJqqSs6J5Kvia7upm3cbDf+E6tGKi8ae+fGx06o=
 			</data>
 		</dict>
 		<key>Headers/FitCloudFestivalWishTimeModel.h</key>
@@ -1108,7 +1108,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZOVZJW8bvlbt8PIDamptDYeg/dzVUh37iAEEQ0oFneA=
+			rKFJXZkorTA607lA0WWlD2mnC9PozUr2tL0zmxuLXCU=
 			</data>
 		</dict>
 		<key>Headers/FitCloudKitConnectRecord.h</key>
@@ -1318,7 +1318,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OVqKKtffKImxPHElcDQYMVgItChWt0VspB/D2YngdQk=
+			lIX51iCOljnm0tjJu1gVO/eaL+++cAAUgDlBEKWuzjs=
 			</data>
 		</dict>
 		<key>Headers/FitCloudUserProfileObject.h</key>
