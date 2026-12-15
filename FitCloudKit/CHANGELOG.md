@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.3.3-beta.20 build20261215001 (2026-12-15)
+
+- Fixed an issue where querying the danmaku list from compatible UGREEN watches would fail to parse the device response.
+
 ## V1.3.3-beta.19 build20261214001 (2026-12-14)
 
 - Added UGREEN danmaku management on compatible watches, including querying the full danmaku list, deleting a single danmaku by index, and a watch-side notification when the user enters the danmaku page.
