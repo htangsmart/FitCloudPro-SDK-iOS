@@ -1,6 +1,6 @@
 # RELEASES
 
-## pcjbird 2026-12-15 Version:1.3.3-beta.20 Build:20261215001
+## pcjbird 2026-12-18 Version:1.3.3-beta.21 Build:20261218001
 
 - Improved WhatsApp connection recovery, chat identity consistency, message ordering, and duplicate reply handling.
 - Improved WhatsApp image and voice compatibility, added App-language support and optional audio processing, and enhanced background speech-to-text replies.
@@ -24,6 +24,8 @@
 - Added device capability reporting for the maximum companion workout duration, defaulting to 360 minutes when unspecified.
 - Added UGREEN danmaku management on compatible watches: query the full danmaku list (queryDanmakuArrayWithCompletion:), delete a single danmaku by index (deleteDanmakuAtIndex:completion:), plus a new FITCLOUDEVENT_WATCHSIDE_ENTERED_DANMAKU_PAGE_NOTIFY event when the user enters the danmaku page on the watch.
 - Danmaku color now uses the built-in color index from the UGREEN configuration rather than per-item color data.
+- Added MAX (OneMe) login, messaging, and quick replies on compatible watches. MAX can run alongside WhatsApp and Telegram.
+- OTA updates now report localized error 90001 when a data segment still fails after three retries.
 
 ## pcjbird 2026-10-28 Version:1.3.2 Build:20261028002
 

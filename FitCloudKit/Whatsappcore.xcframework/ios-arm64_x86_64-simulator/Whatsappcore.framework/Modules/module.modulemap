@@ -1,0 +1,8 @@
+framework module "Whatsappcore" {
+	header "ref.h"
+    header "WACoreWhatsappcore.objc.h"
+    header "Universe.objc.h"
+    header "Whatsappcore.h"
+
+    export *
+}

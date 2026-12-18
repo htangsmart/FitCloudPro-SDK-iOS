@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## V1.3.3-beta.21 build20261218001 (2026-12-18)
+
+- Added MAX (OneMe) login, messaging, and quick replies on compatible watches. MAX can run alongside WhatsApp and Telegram.
+- Improved contact name updates, media delivery, and voice message handling for WhatsApp and Telegram.
+- OTA updates now report localized error 90001 when a data segment still fails after three retries.
+
 ## V1.3.3-beta.20 build20261215001 (2026-12-15)
 
 - Fixed an issue where querying the danmaku list from compatible UGREEN watches would fail to parse the device response.

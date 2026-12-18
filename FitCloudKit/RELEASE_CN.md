@@ -1,6 +1,6 @@
 # 版本更新日志
 
-## pcjbird 2026-12-15 Version:1.3.3-beta.20 Build:20261215001
+## pcjbird 2026-12-18 Version:1.3.3-beta.21 Build:20261218001
 
 - 优化 WhatsApp 连接恢复、会话识别、消息顺序及重复回复处理。
 - 改善 WhatsApp 图片与语音兼容性，新增跟随 App 语言和可选音频处理支持，并优化后台语音转文本回复。
@@ -24,6 +24,8 @@
 - 新增运动互联设备支持的最大运动时间设备能力，未上报或为 0 时默认为 360 分钟。
 - 新增绿联弹幕管理支持：查询完整弹幕列表（queryDanmakuArrayWithCompletion:）、按索引删除单条弹幕（deleteDanmakuAtIndex:completion:），并新增手表端进入弹幕页面通知事件 FITCLOUDEVENT_WATCHSIDE_ENTERED_DANMAKU_PAGE_NOTIFY。
 - 弹幕颜色改用绿联配置中的内置颜色索引，不再随每条弹幕单独下发颜色数据。
+- 新增兼容手表的 MAX（OneMe）登录、消息收发和快捷回复功能，可与 WhatsApp、Telegram 同时使用。
+- OTA 升级时，若同一数据分段重传三次后仍失败，SDK 将返回错误码 90001 和本地化错误提示。
 
 ## pcjbird 2026-10-28 Version:1.3.2 Build:20261028002
 
