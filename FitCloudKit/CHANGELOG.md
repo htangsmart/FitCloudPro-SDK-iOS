@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## V1.3.3-beta.22 build20261222001 (2026-12-22)
+
+- Improved login synchronization for WhatsApp, Telegram, and MAX on compatible watches.
+- Fixed an issue where watches could still display an old WhatsApp QR code after it was removed.
+- Enabled automatic chat setup and removed the manual configuration and account management APIs.
+
 ## V1.3.3-beta.21 build20261218001 (2026-12-18)
 
 - Added MAX (OneMe) login, messaging, and quick replies on compatible watches. MAX can run alongside WhatsApp and Telegram.
