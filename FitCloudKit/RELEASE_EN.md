@@ -1,6 +1,6 @@
 # RELEASES
 
-## pcjbird 2026-12-22 Version:1.3.3-beta.22 Build:20261222001
+## pcjbird 2026-12-24 Version:1.3.3-beta.23 Build:20261224001
 
 - Improved WhatsApp connection recovery, chat identity consistency, message ordering, and duplicate reply handling.
 - Improved WhatsApp image and voice compatibility and background speech-to-text replies.
@@ -27,6 +27,7 @@
 - Added MAX (OneMe) login, messaging, and quick replies on compatible watches. MAX can run alongside WhatsApp and Telegram.
 - OTA updates now report localized error 90001 when a data segment still fails after three retries.
 - Available chat services now activate automatically on compatible watches. Users can complete two-step verification for Telegram and MAX on their phones. Chat login requires watch firmware that supports variable-length profiles. When upgrading, remove calls to the retired chat configuration, account management, and audio processing APIs.
+- Improved support for WhatsApp, Telegram, and MAX replies on compatible watches, including on-demand transcription of saved voice messages.
 
 ## pcjbird 2026-10-28 Version:1.3.2 Build:20261028002
 

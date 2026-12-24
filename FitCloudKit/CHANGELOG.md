@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.3.3-beta.23 build20261224001 (2026-12-24)
+
+- Improved support for WhatsApp, Telegram, and MAX replies on compatible watches, including on-demand transcription of saved voice messages.
+
 ## V1.3.3-beta.22 build20261222001 (2026-12-22)
 
 - Improved login synchronization for WhatsApp, Telegram, and MAX on compatible watches.
