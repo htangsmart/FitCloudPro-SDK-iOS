@@ -1,6 +1,6 @@
 # RELEASES
 
-## pcjbird 2026-12-25 Version:1.3.3-beta.24 Build:20261225001
+## pcjbird 2026-12-25 Version:1.3.3-beta.25 Build:20261225002
 
 - Improved WhatsApp connection recovery, chat identity consistency, message ordering, and duplicate reply handling.
 - Improved WhatsApp image and voice compatibility and background speech-to-text replies.
@@ -28,6 +28,8 @@
 - OTA updates now report localized error 90001 when a data segment still fails after three retries.
 - Available chat services now activate automatically on compatible watches. Users can complete two-step verification for Telegram and MAX on their phones. Chat login requires watch firmware that supports variable-length profiles. When upgrading, remove calls to the retired chat configuration, account management, and audio processing APIs.
 - Improved support for WhatsApp, Telegram, and MAX replies on compatible watches, including on-demand transcription of saved voice messages.
+- To enable Telegram, set `FitCloudOption.telegramConfiguration` when initializing the SDK. Telegram stays disabled if this option is omitted.
+- New optional callbacks report the input language when the watch requests a recording and the source and target languages when it requests translation.
 
 ## pcjbird 2026-10-28 Version:1.3.2 Build:20261028002
 

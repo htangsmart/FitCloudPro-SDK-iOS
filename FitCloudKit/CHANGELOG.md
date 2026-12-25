@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## V1.3.3-beta.25 build20261225002 (2026-12-25)
+
+- Apps must now set `FitCloudOption.telegramConfiguration` at SDK initialization to enable Telegram.
+- Added optional callbacks that report the input language for recording or the source and target languages for translation when the watch requests a session.
+
 ## V1.3.3-beta.24 build20261225001 (2026-12-25)
 
 - Fixed an issue that could prevent some chat images from displaying on compatible watches.

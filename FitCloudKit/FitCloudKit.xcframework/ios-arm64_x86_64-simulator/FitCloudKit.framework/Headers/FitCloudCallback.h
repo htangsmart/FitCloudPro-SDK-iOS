@@ -883,6 +883,12 @@ typedef void (^FitCloudOtherModulesFirmwareVersionQueryCompletion)(BOOL succeed,
 ///   - audioSource: The requested audio source. Start the app-owned recording business, then call
 ///     the matching `accept...` or `reject...` API with the same scene. Accepted non-Opus requests
 ///     do not create an SDK media session.
+///   - inputLanguage: Spoken language for transcription, or FITCLOUDLANGUAGE_NOTSET if unavailable.
+- (void)onDeviceRequestStartAIAudioRecordingWithScene:(FitCloudAIAudioRecordingScene)scene
+                                          audioSource:(FitCloudAIAudioSource)audioSource
+                                          inputLanguage:(FITCLOUDLANGUAGE)inputLanguage;
+
+/// Called only if the app does not implement the language-aware overload above.
 - (void)onDeviceRequestStartAIAudioRecordingWithScene:(FitCloudAIAudioRecordingScene)scene
                                           audioSource:(FitCloudAIAudioSource)audioSource;
 
@@ -932,6 +938,15 @@ typedef void (^FitCloudOtherModulesFirmwareVersionQueryCompletion)(BOOL succeed,
 ///   - audioSource: The requested audio source. Start the app-owned translation service, then call
 ///     the matching `accept...` or `reject...` API with the same mode. Accepted non-Opus requests
 ///     do not create an SDK media session.
+///   - sourceLanguage: Source language reported by the watch, or FITCLOUDLANGUAGE_NOTSET.
+///   - targetLanguage: Target language reported by the watch, or FITCLOUDLANGUAGE_NOTSET.
+/// Both conversation modes share the same language pair in the order reported by the watch.
+- (void)onDeviceRequestStartTranslationVoiceSessionWithMode:(FitCloudAITranslationVoiceMode)mode
+                                                 audioSource:(FitCloudAIAudioSource)audioSource
+                                                 sourceLanguage:(FITCLOUDLANGUAGE)sourceLanguage
+                                                  targetLanguage:(FITCLOUDLANGUAGE)targetLanguage;
+
+/// Called only if the app does not implement the language-aware overload above.
 - (void)onDeviceRequestStartTranslationVoiceSessionWithMode:(FitCloudAITranslationVoiceMode)mode
                                                  audioSource:(FitCloudAIAudioSource)audioSource;
 

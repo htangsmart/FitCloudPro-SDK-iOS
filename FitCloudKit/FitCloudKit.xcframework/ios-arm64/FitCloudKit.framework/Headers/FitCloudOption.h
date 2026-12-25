@@ -8,6 +8,8 @@
 
 #import <Foundation/Foundation.h>
 #import <FitCloudKit/FitCloudKitDefines.h>
+#import <FitCloudKit/FitCloudTelegramConfiguration.h>
+
 
 /// FitCloudKit Initialize Option
 @interface FitCloudOption : NSObject
@@ -92,7 +94,7 @@
 /// Preferred document saving path, relative to NSDocumentDirectory.
 ///
 /// > Important: The default value is empty string. The path must be relative to NSDocumentDirectory and does not support saving to other directories.
-@property(nonatomic, copy) NSString *preferredDocSavingRelativePath;
+@property(nonatomic, copy, null_unspecified) NSString *preferredDocSavingRelativePath;
 
 /// Whether to only scan and discover Bluetooth devices from known manufacturers.
 ///
@@ -104,9 +106,12 @@
 /// > Important: The default value is NO.
 @property(nonatomic, assign) BOOL onlyUsedForConnectingEarbudCase;
 
-
+/// Set this before initializing FitCloudKit on each app launch to enable Telegram.
+/// Leave it nil to keep Telegram disabled. Changes take effect on the next launch.
+/// Link FitCloudWhatsApp and set TdJson.xcframework to Embed & Sign in Xcode.
+@property(nonatomic, strong, nullable) FitCloudTelegramConfiguration *telegramConfiguration;
 
 /// The default initialize option.
-+ (instancetype)defaultOption;
++ (null_unspecified instancetype)defaultOption;
 
 @end

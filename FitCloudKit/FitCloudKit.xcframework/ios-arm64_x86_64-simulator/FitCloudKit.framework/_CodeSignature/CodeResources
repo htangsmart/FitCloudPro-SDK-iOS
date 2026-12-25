@@ -54,7 +54,7 @@
 		</data>
 		<key>Headers/FitCloudCallback.h</key>
 		<data>
-		3pRqztZTLk5LfxhFPmCr6uQtzaM=
+		cDGT2eh53EZLmfs2mACYaVYXxg8=
 		</data>
 		<key>Headers/FitCloudCancellable.h</key>
 		<data>
@@ -322,7 +322,7 @@
 		</data>
 		<key>Headers/FitCloudKit.h</key>
 		<data>
-		Cxd3qBhS2C0iMK+saMI6tf5sBqc=
+		GdMGXtFUcBHiEbJ6rReJXjoh71A=
 		</data>
 		<key>Headers/FitCloudKitConnectRecord.h</key>
 		<data>
@@ -366,7 +366,7 @@
 		</data>
 		<key>Headers/FitCloudOption.h</key>
 		<data>
-		bt1MJcxXbmzMniAzh5BLn6mg+4M=
+		ovbJQGY4d+tK5sbD8CIRCiFiM3U=
 		</data>
 		<key>Headers/FitCloudPRObject.h</key>
 		<data>
@@ -435,6 +435,10 @@
 		<key>Headers/FitCloudTaskModel.h</key>
 		<data>
 		QNSxcKZYoX2RGy+eWW9x4ItB624=
+		</data>
+		<key>Headers/FitCloudTelegramConfiguration.h</key>
+		<data>
+		yZjhrnz9qRmUM1GECwArlcyvc3Q=
 		</data>
 		<key>Headers/FitCloudTodayFortuneDataModel.h</key>
 		<data>
@@ -542,7 +546,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		XgwCrJ55SpxaPwtn4cMdTh3Z0Ng=
+		aZKvyDkorh0W37lhxCDtGDTBz6k=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -639,7 +643,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			td6e/L1qP7/lhUCdFLFjVBOwILqycg6oMiuw9wsLzRQ=
+			RIFqp/G0TdUhQeeYESHDdOXbcDST0SregR5wa9/mibc=
 			</data>
 		</dict>
 		<key>Headers/FitCloudCancellable.h</key>
@@ -1108,7 +1112,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FNcgpQOPUdRugzKIUCNZdyjCjdLjQ7njshMzUi4spGo=
+			nOdvezKh8zfE2/CQhhnML/jqjVblV1ffqeuvcaVxRwc=
 			</data>
 		</dict>
 		<key>Headers/FitCloudKitConnectRecord.h</key>
@@ -1185,7 +1189,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KYRQZaEWju/v/FovUfqdSw6A+kQchW3F6WSz5IH202M=
+			gWD29rIT0vMVyqxNb7mCIEWyUAF2H0R107str0IJDEI=
 			</data>
 		</dict>
 		<key>Headers/FitCloudPRObject.h</key>
@@ -1305,6 +1309,13 @@
 			<key>hash2</key>
 			<data>
 			TwBqIz6HCmRcXqRKRqpSUTUxhQ3RcXQqio5KVjAjyQ8=
+			</data>
+		</dict>
+		<key>Headers/FitCloudTelegramConfiguration.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			r1m6AUwPffQpUShz2SL75RospmTwERmkmB2T3kXDKis=
 			</data>
 		</dict>
 		<key>Headers/FitCloudTodayFortuneDataModel.h</key>
