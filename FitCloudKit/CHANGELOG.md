@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.3.3-beta.24 build20261225001 (2026-12-25)
+
+- Fixed an issue that could prevent some chat images from displaying on compatible watches.
+
 ## V1.3.3-beta.23 build20261224001 (2026-12-24)
 
 - Improved support for WhatsApp, Telegram, and MAX replies on compatible watches, including on-demand transcription of saved voice messages.

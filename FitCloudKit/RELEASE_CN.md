@@ -1,6 +1,6 @@
 # 版本更新日志
 
-## pcjbird 2026-12-24 Version:1.3.3-beta.23 Build:20261224001
+## pcjbird 2026-12-25 Version:1.3.3-beta.24 Build:20261225001
 
 - 优化 WhatsApp 连接恢复、会话识别、消息顺序及重复回复处理。
 - 改善 WhatsApp 图片与语音兼容性，优化后台语音转文本回复。
