@@ -1,6 +1,6 @@
 # 版本更新日志
 
-## pcjbird 2026-12-25 Version:1.3.3-beta.25 Build:20261225002
+## pcjbird 2026-12-29 Version:1.3.3-beta.26 Build:20261229001
 
 - 优化 WhatsApp 连接恢复、会话识别、消息顺序及重复回复处理。
 - 改善 WhatsApp 图片与语音兼容性，优化后台语音转文本回复。
@@ -30,6 +30,7 @@
 - 适配 WhatsApp、Telegram 和 MAX 的消息回复及历史语音转文字功能。
 - 如需启用 Telegram，请在初始化 SDK 时设置 `FitCloudOption.telegramConfiguration`。未设置时，Telegram 保持关闭。
 - 新增可选回调。手表请求开始录音时，App 可获取录入语言；请求开始翻译时，可获取源语言和目标语言。
+- 支持手表重连后补发 MAX 消息。
 
 ## pcjbird 2026-10-28 Version:1.3.2 Build:20261028002
 

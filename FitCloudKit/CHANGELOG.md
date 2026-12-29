@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## V1.3.3-beta.26 build20261229001 (2026-12-29)
+
+- Improved voice message delivery for Telegram and MAX and added support for delivering missed MAX messages after reconnection.
+
 ## V1.3.3-beta.25 build20261225002 (2026-12-25)
 
 - Apps must now set `FitCloudOption.telegramConfiguration` at SDK initialization to enable Telegram.
