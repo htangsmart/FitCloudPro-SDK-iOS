@@ -8,7 +8,6 @@
 
 #import <Foundation/Foundation.h>
 #import <FitCloudKit/FitCloudKitDefines.h>
-#import <FitCloudKit/FitCloudTelegramConfiguration.h>
 
 
 /// FitCloudKit Initialize Option
@@ -105,11 +104,6 @@
 ///
 /// > Important: The default value is NO.
 @property(nonatomic, assign) BOOL onlyUsedForConnectingEarbudCase;
-
-/// Set this before initializing FitCloudKit on each app launch to enable Telegram.
-/// Leave it nil to keep Telegram disabled. Changes take effect on the next launch.
-/// Link FitCloudWhatsApp and set TdJson.xcframework to Embed & Sign in Xcode.
-@property(nonatomic, strong, nullable) FitCloudTelegramConfiguration *telegramConfiguration;
 
 /// The default initialize option.
 + (null_unspecified instancetype)defaultOption;

@@ -1,0 +1,6 @@
+framework module FitCloudSocialMessaging {
+  umbrella header "FitCloudSocialMessaging.h"
+  export *
+
+  module * { export * }
+}

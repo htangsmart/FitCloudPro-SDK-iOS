@@ -1,6 +1,6 @@
 # 版本更新日志
 
-## pcjbird 2026-12-29 Version:1.3.3-beta.26 Build:20261229001
+## pcjbird 2026-12-30 Version:1.3.3-beta.27 Build:20261230001
 
 - 优化 WhatsApp 连接恢复、会话识别、消息顺序及重复回复处理。
 - 改善 WhatsApp 图片与语音兼容性，优化后台语音转文本回复。
@@ -26,11 +26,12 @@
 - 弹幕颜色改用绿联配置中的内置颜色索引，不再随每条弹幕单独下发颜色数据。
 - 新增兼容手表的 MAX（OneMe）登录、消息收发和快捷回复功能，可与 WhatsApp、Telegram 同时使用。
 - OTA 升级时，若同一数据分段重传三次后仍失败，SDK 将返回错误码 90001 和本地化错误提示。
-- 兼容手表自动启用可用的聊天服务，Telegram 和 MAX 登录时可在手机端完成两步验证。聊天登录要求手表固件支持变长名片。升级时请移除旧版聊天配置、账号管理和音频处理接口调用。
+- Telegram 和 MAX 登录支持在手机上完成两步验证。登录需手表固件支持变长名片。移除旧版聊天配置、账号管理和音频处理接口。
 - 适配 WhatsApp、Telegram 和 MAX 的消息回复及历史语音转文字功能。
-- 如需启用 Telegram，请在初始化 SDK 时设置 `FitCloudOption.telegramConfiguration`。未设置时，Telegram 保持关闭。
+- 将 `FitCloudWhatsApp` 更名为 `FitCloudSocialMessaging`，并将 Telegram 配置移至插件。
 - 新增可选回调。手表请求开始录音时，App 可获取录入语言；请求开始翻译时，可获取源语言和目标语言。
 - 支持手表重连后补发 MAX 消息。
+- App 可在运行时分别启用或停用 WhatsApp、Telegram 和 MAX。
 
 ## pcjbird 2026-10-28 Version:1.3.2 Build:20261028002
 

@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## V1.3.3-beta.27 build20261230001 (2026-12-30)
+
+- Renamed `FitCloudWhatsApp` to `FitCloudSocialMessaging` and moved Telegram configuration into the plugin.
+- Apps can now enable or disable WhatsApp, Telegram, and MAX individually at runtime.
+- Added support for the updated on-demand voice message playback protocol.
+
 ## V1.3.3-beta.26 build20261229001 (2026-12-29)
 
 - Improved voice message delivery for Telegram and MAX and added support for delivering missed MAX messages after reconnection.

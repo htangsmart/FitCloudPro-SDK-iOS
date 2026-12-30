@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'FitCloudKit'
-  s.version          = '1.3.3-beta.26'
+  s.version          = '1.3.3-beta.27'
   s.summary          = '和唐公司智能手表SDK'
   s.description      = <<-DESC
                       FitCloudPro智能手表iOS开发框架，提供与手表设备通信等功能的封装。
@@ -35,12 +35,34 @@ Pod::Spec.new do |s|
     maps.user_target_xcconfig = { 'OTHER_LDFLAGS' => '$(inherited) -ObjC' }
   end
 
+  # Shared plugin only. Apps select WhatsApp, MAX or Telegram below.
+  s.subspec 'SocialMessaging' do |messaging|
+    messaging.dependency 'FitCloudKit/Core'
+    messaging.vendored_frameworks = 'FitCloudKit/FitCloudSocialMessaging.xcframework'
+    # FitCloudKit discovers the static plugin by its Objective-C class name.
+    messaging.user_target_xcconfig = { 'OTHER_LDFLAGS' => '$(inherited) -ObjC' }
+  end
+
+  # Both platforms use the same static runtime. Link it only once.
+  s.subspec 'Whatsappcore' do |runtime|
+    runtime.vendored_frameworks = 'FitCloudKit/Whatsappcore.xcframework'
+    runtime.libraries = 'resolv', 'c++'
+  end
+
   s.subspec 'WhatsApp' do |whatsapp|
-    whatsapp.ios.deployment_target = '15.0'
-    whatsapp.dependency 'FitCloudKit/Core'
-    whatsapp.vendored_frameworks = 'FitCloudKit/FitCloudWhatsApp.xcframework', 'FitCloudKit/Whatsappcore.xcframework', 'FitCloudKit/TdJson.xcframework'
-    # The static plugin is discovered at runtime, so its Objective-C classes must be linked.
-    whatsapp.user_target_xcconfig = { 'OTHER_LDFLAGS' => '$(inherited) -ObjC' }
+    whatsapp.dependency 'FitCloudKit/SocialMessaging'
+    whatsapp.dependency 'FitCloudKit/Whatsappcore'
+  end
+
+  s.subspec 'MAX' do |max|
+    max.dependency 'FitCloudKit/SocialMessaging'
+    max.dependency 'FitCloudKit/Whatsappcore'
+  end
+
+  # CocoaPods embeds TdJson only for apps that select Telegram.
+  s.subspec 'Telegram' do |telegram|
+    telegram.dependency 'FitCloudKit/SocialMessaging'
+    telegram.vendored_frameworks = 'FitCloudKit/TdJson.xcframework'
   end
 
   s.subspec 'NetSockets' do |net_sockets|

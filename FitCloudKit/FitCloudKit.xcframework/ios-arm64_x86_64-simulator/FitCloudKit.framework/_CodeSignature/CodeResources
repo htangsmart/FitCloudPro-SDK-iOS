@@ -322,7 +322,7 @@
 		</data>
 		<key>Headers/FitCloudKit.h</key>
 		<data>
-		JF8dFBxAi1swypQSNOcffQoqtaQ=
+		VmiaS1L5YUtHtD+aaKm0hk0JTSo=
 		</data>
 		<key>Headers/FitCloudKitConnectRecord.h</key>
 		<data>
@@ -366,7 +366,7 @@
 		</data>
 		<key>Headers/FitCloudOption.h</key>
 		<data>
-		ovbJQGY4d+tK5sbD8CIRCiFiM3U=
+		JfnT6EYUYO4s0D9KZqbXv5Vyuls=
 		</data>
 		<key>Headers/FitCloudPRObject.h</key>
 		<data>
@@ -435,10 +435,6 @@
 		<key>Headers/FitCloudTaskModel.h</key>
 		<data>
 		QNSxcKZYoX2RGy+eWW9x4ItB624=
-		</data>
-		<key>Headers/FitCloudTelegramConfiguration.h</key>
-		<data>
-		yZjhrnz9qRmUM1GECwArlcyvc3Q=
 		</data>
 		<key>Headers/FitCloudTodayFortuneDataModel.h</key>
 		<data>
@@ -546,7 +542,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		qq/6hIhiMSbLPTn/HofH/tfS7HM=
+		s7yZQ73eS3j5tZLgfatGoErcWNo=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -1112,7 +1108,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JTMiX0rYwXdZ2cOC8YorAGxMTddJMBWPNj8AoegaC8M=
+			HalgH/YW/peBVnxuLU2a5lUfEQNx9H+KF5X/Ntp6pzU=
 			</data>
 		</dict>
 		<key>Headers/FitCloudKitConnectRecord.h</key>
@@ -1189,7 +1185,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gWD29rIT0vMVyqxNb7mCIEWyUAF2H0R107str0IJDEI=
+			msQCNJPw/d4+McEf4Tn8vUSWQrqpUcajNDFPNR2J6+k=
 			</data>
 		</dict>
 		<key>Headers/FitCloudPRObject.h</key>
@@ -1309,13 +1305,6 @@
 			<key>hash2</key>
 			<data>
 			TwBqIz6HCmRcXqRKRqpSUTUxhQ3RcXQqio5KVjAjyQ8=
-			</data>
-		</dict>
-		<key>Headers/FitCloudTelegramConfiguration.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			r1m6AUwPffQpUShz2SL75RospmTwERmkmB2T3kXDKis=
 			</data>
 		</dict>
 		<key>Headers/FitCloudTodayFortuneDataModel.h</key>
