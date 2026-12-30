@@ -39,6 +39,7 @@ Pod::Spec.new do |s|
   s.subspec 'SocialMessaging' do |messaging|
     messaging.dependency 'FitCloudKit/Core'
     messaging.vendored_frameworks = 'FitCloudKit/FitCloudSocialMessaging.xcframework'
+    messaging.resource = 'FitCloudKit/FitCloudSocialMessaging.bundle'
     # FitCloudKit discovers the static plugin by its Objective-C class name.
     messaging.user_target_xcconfig = { 'OTHER_LDFLAGS' => '$(inherited) -ObjC' }
   end
