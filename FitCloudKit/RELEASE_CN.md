@@ -1,6 +1,6 @@
 # 版本更新日志
 
-## pcjbird 2026-12-30 Version:1.3.3-beta.27 Build:20261230001
+## pcjbird 2026-12-30 Version:1.3.3-beta.28 Build:20261230002
 
 - 优化 WhatsApp 连接恢复、会话识别、消息顺序及重复回复处理。
 - 改善 WhatsApp 图片与语音兼容性，优化后台语音转文本回复。
@@ -32,6 +32,8 @@
 - 新增可选回调。手表请求开始录音时，App 可获取录入语言；请求开始翻译时，可获取源语言和目标语言。
 - 支持手表重连后补发 MAX 消息。
 - App 可在运行时分别启用或停用 WhatsApp、Telegram 和 MAX。
+- FitCloudSocialMessaging 默认跟随 App 语言，支持通过 `FCSMCompanion.locale` 在运行时切换语言。
+- FitCloudSocialMessaging 新增对资源包 `FitCloudSocialMessaging.bundle` 的依赖。
 
 ## pcjbird 2026-10-28 Version:1.3.2 Build:20261028002
 

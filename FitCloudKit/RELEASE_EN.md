@@ -1,6 +1,6 @@
 # RELEASES
 
-## pcjbird 2026-12-30 Version:1.3.3-beta.27 Build:20261230001
+## pcjbird 2026-12-30 Version:1.3.3-beta.28 Build:20261230002
 
 - Improved WhatsApp connection recovery, chat identity consistency, message ordering, and duplicate reply handling.
 - Improved WhatsApp image and voice compatibility and background speech-to-text replies.
@@ -32,6 +32,8 @@
 - New optional callbacks report the input language when the watch requests a recording and the source and target languages when it requests translation.
 - Missed MAX messages can now be delivered when the watch reconnects.
 - Apps can now enable or disable WhatsApp, Telegram, and MAX individually at runtime.
+- FitCloudSocialMessaging now follows the app’s language by default and supports runtime language changes via `FCSMCompanion.locale`.
+- FitCloudSocialMessaging now requires the `FitCloudSocialMessaging.bundle` resource bundle.
 
 ## pcjbird 2026-10-28 Version:1.3.2 Build:20261028002
 

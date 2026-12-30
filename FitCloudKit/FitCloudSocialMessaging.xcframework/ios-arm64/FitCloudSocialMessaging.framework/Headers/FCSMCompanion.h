@@ -7,6 +7,13 @@ NS_ASSUME_NONNULL_BEGIN
 /// 社交消息插件。以下设置可随时修改，断开重连后仍然有效，App 重新启动后恢复默认值。
 @interface FCSMCompanion : NSObject
 
+/// 插件使用的语言和地区，默认跟随当前 App 的本地化语言。
+///
+/// 可随时设置。传入 nil 恢复跟随 App，读取时始终返回实际使用的 locale。
+/// 影响消息占位文本、登录提示、Telegram 本人姓名顺序和新发起的语音识别。
+/// 不会更改手表的系统语言，也不会翻译消息正文。
+@property(class, atomic, copy, null_resettable) NSLocale *locale;
+
 /// App 允许启用的平台，默认值为 FCSMPlatformsAll。
 ///
 /// 读取此属性可获得 App 最近一次设置的值。插件按设置顺序异步启动或停止客户端。

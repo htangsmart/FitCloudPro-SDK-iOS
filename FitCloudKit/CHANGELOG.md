@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## V1.3.3-beta.28 build20261230002 (2026-12-30)
+
+- FitCloudSocialMessaging now follows the app’s language by default and supports runtime language changes via `FCSMCompanion.locale`.
+- FitCloudSocialMessaging now requires the `FitCloudSocialMessaging.bundle` resource bundle.
+- Fixed incorrect login status reporting when two-step verification is canceled or cannot be displayed.
+
 ## V1.3.3-beta.27 build20261230001 (2026-12-30)
 
 - Renamed `FitCloudWhatsApp` to `FitCloudSocialMessaging` and moved Telegram configuration into the plugin.
